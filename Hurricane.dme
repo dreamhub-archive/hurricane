@@ -1,0 +1,39 @@
+// DM Environment file for Hurricane.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "Ambulance.dm"
+#include "Attire.dm"
+#include "BYOS.dm"
+#include "Cars.dm"
+#include "Closet.dm"
+#include "Doors.dm"
+#include "Fire.dm"
+#include "Host.dm"
+#include "Hurricane.dm"
+#include "Information.dm"
+#include "Launcher.dm"
+#include "Move.dm"
+#include "NoMob.dm"
+#include "Objects.dm"
+#include "Power.dm"
+#include "Rain.dm"
+#include "Road.dm"
+#include "Timer.dm"
+#include "Turf.dm"
+#include "Verbs.dm"
+#include "Wall.dm"
+#include "Water.dm"
+#include "Main.dmp"
+// END_INCLUDE
+
