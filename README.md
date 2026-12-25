@@ -19,7 +19,7 @@ Preserved at version 4-D.
 | **Contents** | 22 source files · 1 map · 8 icon sheets · 5 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/hurricane
+https://atomixentertainment.org/hurricane
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
